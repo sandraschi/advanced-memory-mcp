@@ -26,7 +26,7 @@
 └── Templates: Jinja2 + HTMX-style interactions
 
 # MCP Server Component (FastMCP 2.13.1)
-├── Protocol: MCP 2024-11-05
+├── Protocol: MCP 2026-07-28
 ├── Transport: Stdio (primary)
 ├── Tools: 250+ aggregated from ecosystem
 └── Clients: Multi-client configuration management
@@ -126,7 +126,7 @@
 
 ### **Version Information**
 - **Current Version:** v0.3.0-beta (2025-12-17)
-- **MCP Protocol:** 2024-11-05 (latest)
+- **MCP Protocol:** 2026-07-28 (latest)
 - **FastMCP:** 2.13.1 (cutting edge)
 - **Python:** 3.10+ required, 3.11+ optimized
 
