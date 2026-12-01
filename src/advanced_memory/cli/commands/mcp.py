@@ -70,6 +70,15 @@ def mcp(
     host: str = typer.Option("127.0.0.1", help="Host for HTTP transports (default 127.0.0.1)"),
     port: int = typer.Option(8000, help="Port for HTTP transports"),
     path: str = typer.Option("/mcp", help="Path prefix for streamable-http transport"),
+    rest_port: int = typer.Option(
+        0,
+        "--rest-port",
+        help=(
+            "Also serve the REST API (webapp backend) on this port from the same "
+            "process. Streamable-http only. 0 = off. Keeps the daemon the single "
+            "writer instead of a second REST service racing it for the vault lock."
+        ),
+    ),
     agentic: bool = typer.Option(
         False,
         "--agentic",
@@ -254,6 +263,26 @@ def mcp(
             from fastmcp.experimental.transforms.code_mode import CodeMode
 
             mcp_server.add_transform(CodeMode())
+
+        if rest_port and transport == "streamable-http":
+            # One writer process serves both ports (SPEC_SINGLE_WRITER): the
+            # REST backend used to be a second NSSM service that raced this
+            # daemon for .writer.lock at boot.
+            from advanced_memory.api.app import app as rest_app
+            from advanced_memory.mcp.dual_http import serve_mcp_and_rest
+
+            asyncio.run(
+                serve_mcp_and_rest(
+                    mcp_server,
+                    rest_app,
+                    host=host,
+                    mcp_port=port,
+                    rest_port=rest_port,
+                    path=path,
+                    log_level="INFO",
+                )
+            )
+            return
 
         mcp_server.run(
             transport=transport,
