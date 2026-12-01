@@ -267,6 +267,16 @@ class WatchService:
                 adds.remove(added_path)
                 modifies.append(added_path)
 
+        # The same atomic writes also report the target as deleted (os.replace
+        # on Windows). A "deleted" path that is still on disk was rewritten, not
+        # removed: taking it literally dropped the entity of a live note.
+        for deleted_path in list(deletes):
+            if (directory / deleted_path).is_file():
+                logger.debug(f"Ignoring delete event for file still on disk, path={deleted_path}")
+                deletes.remove(deleted_path)
+                if deleted_path not in modifies and deleted_path not in adds:
+                    modifies.append(deleted_path)
+
         # Track processed files to avoid duplicates
         processed: set[str] = set()
 

@@ -383,8 +383,11 @@ Test content for rapid moves
         await watch_service.handle_changes(test_project, changes)
 
     # Verify final state
+    # The file is still on disk, so the delete event describes a rewrite and
+    # the note must end up indexed. This used to assert `is None`, which pinned
+    # the desync where a live file had no entity (BUG-048 b).
     original_entity = await sync_service.entity_repository.get_by_file_path("original.md")
-    assert original_entity is None  # delete event is handled
+    assert original_entity is not None
 
 
 @pytest.mark.asyncio
@@ -477,3 +480,33 @@ def test_is_project_path(watch_service, tmp_path):
 
     # Test the project path itself
     assert watch_service.is_project_path(project, project_path) is False
+
+
+@pytest.mark.asyncio
+async def test_atomic_replace_of_indexed_file_keeps_the_entity(
+    watch_service, project_config, test_project, sync_service
+):
+    """An atomic rewrite (temp file + os.replace) of an indexed note is an update, not a delete.
+
+    On Windows the watcher reports deleted + added + modified for the same
+    path. Taking the delete literally dropped the entity while the file was
+    still on disk, so every API edit of an existing note de-indexed it.
+    """
+    project_dir = project_config.home
+    test_file = project_dir / "atomic_note.md"
+    await create_test_file(test_file, "---\ntype: knowledge\n---\n# Atomic Note\nInitial content\n")
+    await sync_service.sync(project_dir)
+
+    await create_test_file(test_file, "---\ntype: knowledge\n---\n# Atomic Note\nRewritten content\n")
+    changes = {
+        (Change.deleted, str(test_file)),
+        (Change.added, str(test_file)),
+        (Change.modified, str(test_file)),
+    }
+
+    with patch("advanced_memory.cli.commands.sync.get_sync_service", return_value=sync_service):
+        await watch_service.handle_changes(test_project, changes)
+
+    entity = await sync_service.entity_repository.get_by_file_path("atomic_note.md")
+    assert entity is not None
+    assert [e for e in watch_service.state.recent_events if e.action == "deleted"] == []
