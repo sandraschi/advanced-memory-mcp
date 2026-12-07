@@ -37,3 +37,6 @@ skill-zips/
 *.bak.*
 *.bak-*
 *.bak-sync
+
+# editor and agent backup files
+*.bak_*
