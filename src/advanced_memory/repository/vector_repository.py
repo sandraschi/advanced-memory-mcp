@@ -95,7 +95,7 @@ def _load_text_embedding(model_name: str, max_retries: int = 2) -> tuple[Any, st
             )
             if is_onnx_error and attempt < max_retries - 1:
                 logger.warning(
-                    "ONNX model load failed (attempt %d/%d): %s â€” purging cache and retrying.",
+                    "ONNX model load failed (attempt %d/%d): %s - purging cache and retrying.",
                     attempt + 1,
                     max_retries,
                     e,

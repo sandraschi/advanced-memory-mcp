@@ -1,4 +1,4 @@
-﻿# Development â€” repo tasks (`just`)
+﻿# Development - repo tasks (`just`)
 
 This project uses a [Just](https://github.com/casey/just) file for linting, tests, and packaging. From the **repository root**, run:
 
