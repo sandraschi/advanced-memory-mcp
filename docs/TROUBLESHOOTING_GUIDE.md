@@ -35,7 +35,7 @@ tail -20 ~/.config/claude/logs/mcp-server-advanced-memory-mcp.log
 #### Diagnosis
 ```bash
 # Check if Advanced Memory is installed
-python -c "import advanced_memory; print('âœ… Installed')"
+python -c "import advanced_memory; print('✅ Installed')"
 
 # Check MCP server
 python -m advanced_memory.mcp.server --help
@@ -452,12 +452,12 @@ adn_content("read", identifier="test-note")
 #### Common Log Patterns
 ```
 # Success patterns
-âœ… Operation completed successfully
+✅ Operation completed successfully
 [INFO] File synced: /path/to/file.md
 [INFO] Entity created: entity-id
 
 # Error patterns
-âŒ Error: Database is locked
+❌ Error: Database is locked
 [ERROR] File not found: /path/to/file.md
 [ERROR] Permission denied: /path/to/directory
 ```

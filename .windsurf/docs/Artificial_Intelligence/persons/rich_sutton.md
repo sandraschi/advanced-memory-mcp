@@ -7,7 +7,7 @@ Richard S. Sutton is a distinguished research scientist at DeepMind and a Profes
 - [David Silver](/ai/persons/david_silver.md) - Colleague at DeepMind, co-creator of AlphaGo
 - [Doina Precup](/ai/persons/doina_precup.md) - Former PhD student, now leading RL researcher
 - [Andrew Barto](/ai/persons/andrew_barto.md) - Long-time collaborator and co-author
-- [Csaba SzepesvÃ¡ri](/ai/persons/csaba_szepesvari.md) - Colleague in reinforcement learning theory
+- [Csaba Szepesvári](/ai/persons/csaba_szepesvari.md) - Colleague in reinforcement learning theory
 - [Joelle Pineau](/ai/persons/joelle_pineau.md) - Colleague in Canadian AI research
 
 ## Key Contributions

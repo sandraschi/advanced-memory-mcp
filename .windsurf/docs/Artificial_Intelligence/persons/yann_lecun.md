@@ -7,7 +7,7 @@ Yann LeCun is a French-American computer scientist working primarily in machine 
 - [Geoffrey Hinton](/ai/persons/geoffrey_hinton.md) - Co-recipient of the 2018 Turing Award, fellow deep learning pioneer
 - [Yoshua Bengio](/ai/persons/yoshua_bengio.md) - The third recipient of the 2018 Turing Award, co-author on deep learning research
 - [Demis Hassabis](/ai/persons/demis_hassabis.md) - DeepMind CEO, shares interest in biologically-inspired AI
-- [LÃ©on Bottou](/ai/persons/leon_bottou.md) - Long-time collaborator on machine learning research
+- [Léon Bottou](/ai/persons/leon_bottou.md) - Long-time collaborator on machine learning research
 - [Yejin Choi](/ai/persons/yejin_choi.md) - Colleague at MetaI Research working on AI and language understanding
 
 ## Key Contributions
@@ -17,7 +17,7 @@ Yann LeCun is a French-American computer scientist working primarily in machine 
 - Co-developer of the DjVu image compression technology
 
 ## Biography
-Born in Soisy-sous-Montmorency, France, LeCun received his DiplÃ´me d'IngÃ©nieur from ESIEE Paris and his PhD from Sorbonne UniversitÃ©. He worked at&T Bellaboratories and later became a professor at New York University. He is currently VP & Chief AI Scientist at Meta (formerly Facebook).
+Born in Soisy-sous-Montmorency, France, LeCun received his Diplôme d'Ingénieur from ESIEE Paris and his PhD from Sorbonne Université. He worked at&T Bellaboratories and later became a professor at New York University. He is currently VP & Chief AI Scientist at Meta (formerly Facebook).
 
 ## Major Works
 ### LeNet-5 (1998)

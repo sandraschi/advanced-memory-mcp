@@ -31,11 +31,11 @@ API_Reference.mdeploymentGuide.md
 ### Standardirectories
 ```
 docs/
-â”œâ”€â”€ guides/           # Tutorials and how-to guides
-â”œâ”€â”€ reference/        # API and technical references
-â”œâ”€â”€ concepts/         # Conceptual explanations
-â”œâ”€â”€ examples/         # Codexamples
-â””â”€â”€ resources/        # Images and other assets
+├── guides/           # Tutorials and how-to guides
+├── reference/        # API and technical references
+├── concepts/         # Conceptual explanations
+├── examples/         # Codexamples
+└── resources/        # Images and other assets
 ```
 
 ### Documentation Types

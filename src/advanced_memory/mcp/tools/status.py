@@ -409,9 +409,9 @@ async def _get_diagnostic_status() -> str:
 
             # Check for stability issues
             if error_count > 5:
-                status_lines.append(f"- **âš ï¸ Stability Issue**: High error count ({error_count})")
+                status_lines.append(f"- **⚠️ Stability Issue**: High error count ({error_count})")
             if not running and pid:
-                status_lines.append("- **âš ï¸ Stability Issue**: Service stopped unexpectedly")
+                status_lines.append("- **⚠️ Stability Issue**: Service stopped unexpectedly")
 
             # Recent events
             recent_events = watch_data.get("recent_events", [])

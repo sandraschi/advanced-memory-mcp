@@ -14,14 +14,14 @@ function Download-Paper {
         $webClient = New-Object System.Net.WebClient
         $webClient.DownloadFile($url, $outputPath)
         if (Test-Path $outputPath) {
-            Write-Host "âœ" Successfully downloaded $paperName" -ForegroundColor Green
+            Write-Host "[OK] Successfully downloaded $paperName" -ForegroundColor Green
             return $true
         } else {
-            Write-Host "âœ- Failed to download $paperName" -ForegroundColor Red
+            Write-Host "[X] Failed to download $paperName" -ForegroundColor Red
             return $false
         }
     } catch {
-        Write-Host "âœ- Error downloading $paperName : $_" -ForegroundColor Red
+        Write-Host "[X] Error downloading $paperName : $_" -ForegroundColor Red
         return $false
     }
 }

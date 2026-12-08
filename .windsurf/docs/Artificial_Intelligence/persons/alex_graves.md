@@ -4,7 +4,7 @@
 Alex Graves is a British computer scientist and research scientist at DeepMind, specializing in deep learning, particularly in the areas of recurrent neural networks (RNNs), sequence prediction, and reinforcement learning. He is best known for his work on long short-termemory (LSTM) networks, connectionistemporal classification (CTC), and neural Turing machines (NTMs). Graves' researchas had a significant impact on speech recognition, handwriting recognition, and sequence modeling.
 
 ## Related Figures
-- [JÃ¼rgen Schmidhuber](/ai/persons/juergen_schmidhuber.md) - Collaborator on LSTM research
+- [Jürgen Schmidhuber](/ai/persons/juergen_schmidhuber.md) - Collaborator on LSTM research
 - [Geoffrey Hinton](/ai/persons/geoffrey_hinton.md) - PhD advisor
 - [David Silver](/ai/persons/david_silver.md) - Colleague at DeepMind
 - [Ilya Sutskever](/ai/persons/ilya_sutskever.md) - Colleague in deep learning research
@@ -18,7 +18,7 @@ Alex Graves is a British computer scientist and research scientist at DeepMind, 
 - Work on deep reinforcement learning and policy gradient methods
 
 ## Biography
-Born in the United Kingdom, Graves earned his BA in Mathematics from the University of Cambridge and his PhD in Artificial Intelligence from the University of Edinburgh under the supervision of Geoffrey Hinton. After completing his PhD, he worked as a postdoctoral researcher at IDSIA in Switzerland under JÃ¼rgen Schmidhuber before joining DeepMind in 2014. His thesis on "Supervised Sequence Labelling with Recurrent Neural Networks" is considered a foundational text in the field.
+Born in the United Kingdom, Graves earned his BA in Mathematics from the University of Cambridge and his PhD in Artificial Intelligence from the University of Edinburgh under the supervision of Geoffrey Hinton. After completing his PhD, he worked as a postdoctoral researcher at IDSIA in Switzerland under Jürgen Schmidhuber before joining DeepMind in 2014. His thesis on "Supervised Sequence Labelling with Recurrent Neural Networks" is considered a foundational text in the field.
 
 ## Major Works
 ### Connectionistemporal Classification (2006)

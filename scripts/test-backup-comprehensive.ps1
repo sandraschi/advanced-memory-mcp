@@ -30,8 +30,8 @@ function Write-TestLog {
     }
 
     $prefix = switch ($Level) {
-        "PASS" { "[âœ"]" }
-        "FAIL" { "[âœ-]" }
+        "PASS" { "["]" }
+        "FAIL" { "[[X]]" }
         "WARN" { "[!]" }
         default { "[i]" }
     }

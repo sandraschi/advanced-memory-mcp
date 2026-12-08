@@ -1,7 +1,7 @@
 # Hugo Larochelle (1983-Present)
 
 ## Overview
-Hugo Larochelle is a Canadian computer scientist and research scientist at Google Brain, where he previously led the Google Brain team in Montreal. He is an Associate Professor athe UniversitÃ© de MontrÃ©al and a core academic member of Mila - Quebec AInstitute. Larochelle is known for his work on deep learning, particularly in the areas of neural networks, meta-learning, and few-shot learning.
+Hugo Larochelle is a Canadian computer scientist and research scientist at Google Brain, where he previously led the Google Brain team in Montreal. He is an Associate Professor athe Université de Montréal and a core academic member of Mila - Quebec AInstitute. Larochelle is known for his work on deep learning, particularly in the areas of neural networks, meta-learning, and few-shot learning.
 
 ## Related Figures
 - [Yoshua Bengio](/ai/persons/yoshua_bengio.md) - Colleague at Miland UdeM
@@ -18,7 +18,7 @@ Hugo Larochelle is a Canadian computer scientist and research scientist at Googl
 - Leadership in the Canadian AI research community
 
 ## Biography
-Larochelle completed his PhD athe UniversitÃ© de MontrÃ©al under the supervision of Yoshua Bengio. After postdoctoral work athe University of Toronto with Geoffrey Hinton, held faculty positions athe UniversitÃ© de Sherbrooke and Twitter. He later joined Google Brain as a research scientist and became thead of the Google Brain team in Montreal beforeturning to academia while maintaining his affiliation with Google.
+Larochelle completed his PhD athe Université de Montréal under the supervision of Yoshua Bengio. After postdoctoral work athe University of Toronto with Geoffrey Hinton, held faculty positions athe Université de Sherbrooke and Twitter. He later joined Google Brain as a research scientist and became thead of the Google Brain team in Montreal beforeturning to academia while maintaining his affiliation with Google.
 
 ## Major Works
 ### Theano (2007-2017)
@@ -44,7 +44,7 @@ Larochelle completed his PhD athe UniversitÃ© de MontrÃ©al under the supervi
 
 ## Current Work
 - Research Scientist, Google Brain
-- Associate Professor, UniversitÃ© de MontrÃ©al
+- Associate Professor, Université de Montréal
 - Core Academic Member, Mila - Quebec AInstitute
 - Research in deep learning, meta-learning, and AI safety
 
