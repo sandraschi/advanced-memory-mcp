@@ -12,6 +12,19 @@ from advanced_memory.config import CONFIG_FILE_NAME, DATABASE_NAME, ConfigManage
 from advanced_memory.mcp.mcp_instance import mcp
 
 
+def _unpack_backup(archive_path: Path, extract_path: Path) -> None:
+    """Unpack a backup archive into extract_path without letting members escape it.
+
+    Tar members go through the PEP 706 "data" filter, which refuses "..", absolute
+    paths and links that leave extract_path (path traversal, CVE-2007-4559) and
+    raises tarfile.FilterError. zipfile already strips such names on its own.
+    """
+    if archive_path.suffix.lower() == ".zip":
+        shutil.unpack_archive(archive_path, extract_path, "zip")
+    else:
+        shutil.unpack_archive(archive_path, extract_path, "tar", filter="data")
+
+
 # @mcp.tool
 async def import_from_archive(
     archive_path: str | Path,
@@ -48,10 +61,7 @@ async def import_from_archive(
             extract_path.mkdir()
 
             logger.info(f"Extracting archive: {archive_path}")
-            if archive_path.suffix.lower() == ".zip":
-                shutil.unpack_archive(archive_path, extract_path, "zip")
-            else:
-                shutil.unpack_archive(archive_path, extract_path, "tar")
+            _unpack_backup(archive_path, extract_path)
 
             # Validate archive structure
             archive_root = extract_path / "basic-memory-backup"

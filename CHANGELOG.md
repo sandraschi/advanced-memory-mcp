@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.11.1] - 2026-12-14
+
+### Security
+
+- **Path traversal in backup import (CVE-2007-4559 class).** `import_from_archive` unpacked tar backups with `shutil.unpack_archive()` and no member filter, so a crafted backup could write outside the temporary extract directory. Unpacking moved to `_unpack_backup()`, which uses PEP 706 `filter="data"` for tar. Regression tests in `tests/mcp/test_import_archive_containment.py`.
+  Fleet audit: `mcp-central-docs/audits/2026-12-14-tar-path-traversal.md`.
+
 ## [1.11.0] - Flagship native scaffold, hybrid RAG, note-edit fix (2026-09-12)
 
 ### Added
